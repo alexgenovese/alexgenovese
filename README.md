@@ -40,10 +40,10 @@ That experience shapes how I build: start with the customer journey, connect the
 I write about AI systems, customer intelligence and ecommerce on [alexgenovese.com](https://alexgenovese.com).
 
 <!-- BLOG-POST-LIST:START -->
+- [AI agent search optimization: how fashion brands win in 2026](https://alexgenovese.com/win-in-ai-agent-search-fashion-brands-2026/)
 - [Build an AI-era fashion funnel with archives, agents and fan clubs](https://alexgenovese.com/fashion-ai-era-funnel-archives-agents-fan-clubs/)
 - [AI agent search optimization: how fashion brands win unbranded searches](https://alexgenovese.com/optimize-product-data-for-ai-agent-search/)
 - [Beyond classic RAG: hybrid GraphRAG for ecommerce recommendations that convert](https://alexgenovese.com/beyond-classic-rag-hybrid-graphrag-for-ecommerce-recommendations-that-convert/)
-- [Six Levers to Reduce LLM Inference Costs](https://alexgenovese.com/six-levers-to-reduce-llm-inference-costs/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Work with me
