@@ -40,10 +40,10 @@ That experience shapes how I build: start with the customer journey, connect the
 I write about AI systems, customer intelligence and ecommerce on [alexgenovese.com](https://alexgenovese.com).
 
 <!-- BLOG-POST-LIST:START -->
+- [An AI search attribution influence report fashion brands can defend](https://alexgenovese.com/ai-search-attribution-influence-report-fashion/)
 - [GA4 AI Overview report fashion brands guide: read it and act](https://alexgenovese.com/measure-ai-overview-opportunity-with-ga4-and-search-console/)
 - [AI shopping agents favor fashion brands with structured product data](https://alexgenovese.com/how-fashion-brands-optimize-product-data-for-ai-agent-shopping/)
 - [AI agent search optimization: how fashion brands win in 2026](https://alexgenovese.com/win-in-ai-agent-search-fashion-brands-2026/)
-- [Build an AI-era fashion funnel with archives, agents and fan clubs](https://alexgenovese.com/fashion-ai-era-funnel-archives-agents-fan-clubs/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Work with me
